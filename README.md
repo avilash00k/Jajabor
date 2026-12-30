@@ -59,29 +59,29 @@ User Interface
 - Interactive navigation and user feedback.
 
 
-Tech Stack
+Technologies Used
 
-Technology : Purpose\
-
-HTML5 : Page structure 
-CSS3 : Styling
-JavaScript : Application logic
-Bootstrap : Responsive UI
-Node.js : JavaScript runtime
-Express.js : Backend framework
-MongoDB : Database
-Mongoose : Database modelling
-EJS : Server-side templating
-Passport.js : Authentication
-Passport-Local : Local authentication strategy
-Joi : Data validation
-Multer : File upload handling
-Cloudinary : Image storage
-Mapbox : Interactive maps
-connect-mongo : Session storage
-express-session : Session management
-connect-flash : Flash notifications
-method-override : HTTP method overriding
+| Technology | Purpose |
+| --- | --- |
+| HTML5 | Page structure |
+| CSS3 | Styling |
+| JavaScript | Application logic |
+| Bootstrap | Responsive UI |
+| Node.js | JavaScript runtime |
+| Express.js | Backend framework |
+| MongoDB | Database |
+| Mongoose | Database modelling |
+| EJS | Server-side templating |
+| Passport.js | Authentication |
+| Passport-Local | Local authentication strategy |
+| Joi | Data validation |
+| Multer | File upload handling |
+| Cloudinary | Image storage |
+| Mapbox | Interactive maps |
+| connect-mongo | Session storage |
+| express-session | Session management |
+| connect-flash | Flash notifications |
+| method-override | HTTP method overriding |
 
 
 Getting Started
