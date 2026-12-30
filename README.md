@@ -61,9 +61,9 @@ User Interface
 
 Tech Stack
 
-Technology : Purpose
+Technology : Purpose\
 
-HTML5 : Page structure
+HTML5 : Page structure 
 CSS3 : Styling
 JavaScript : Application logic
 Bootstrap : Responsive UI
