@@ -1,6 +1,6 @@
-WanderLust
+Jajabor
 
-WanderLust is an end to end vacation rental platform inspired by Airbnb, where users can explore accommodation listings, create their own properties, manage listings, and share their experiences through reviews, providing an interactive platform connecting property owners and travelers.
+Jajabor is an end to end vacation rental platform inspired by Airbnb, where users can explore accommodation listings, create their own properties, manage listings, and share their experiences through reviews, providing an interactive platform connecting property owners and travelers.
 
 Built using the MERN-related JavaScript ecosystem, with Express.js, MongoDB, Mongoose, and EJS. This project gave me practical experience in backend development, database management, server side validation and building dynamic web applications.
 
@@ -86,7 +86,7 @@ method-override : HTTP method overriding
 
 Getting Started
 
-Follow these steps to run WanderLust locally.
+Follow these steps to run Jajabor locally.
 
 Prerequisites
 
@@ -107,7 +107,7 @@ git clone <your-repository-url>
 Navigate to the project directory:
 
 ```bash
-cd WanderLust
+cd Jajabor
 ```
 
 2. Install Dependencies
@@ -167,7 +167,7 @@ http://localhost:8080
 
 Security
 
-WanderLust implements several security measures:
+Jajabor implements several security measures:
 
 - Password hashing through Passport-Local-Mongoose.
 - Authentication middleware for protected routes.
@@ -180,7 +180,7 @@ WanderLust implements several security measures:
 
 Future Improvements
 
-Potential enhancements to make WanderLust an even more comprehensive vacation rental platform:
+Potential enhancements to make Jajabor an even more comprehensive vacation rental platform:
 
 - Booking and reservation management.
 - Online payment integration.
